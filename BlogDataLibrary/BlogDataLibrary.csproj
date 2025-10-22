@@ -80,6 +80,7 @@
   <ItemGroup>
     <Compile Include="Database\ISqlDataAccess.cs" />
     <Compile Include="Database\SQLDataAccess.cs" />
+    <Compile Include="Data\ISqlData.cs" />
     <Compile Include="Data\SQLData.cs" />
     <Compile Include="Models\ListPostModel.cs" />
     <Compile Include="Models\PostModel.cs" />
