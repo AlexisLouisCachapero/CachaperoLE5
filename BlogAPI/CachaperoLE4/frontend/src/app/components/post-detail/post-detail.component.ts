@@ -17,7 +17,7 @@ export class PostDetailComponent implements OnInit, OnDestroy {
 
   constructor(
     private route: ActivatedRoute,
-    private http: HttpClient
+    private http: HttpClient //
   ) { }
 
   ngOnInit(): void {
